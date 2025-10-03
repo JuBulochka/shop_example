@@ -1,0 +1,189 @@
+@media screen and (max-width: 375px) {
+    .container {
+        max-width: 345px;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .header-buttons {
+        display: none;
+    }
+
+    .header__input {
+        width: 190px;
+    }
+
+    .header-img {
+        display: none;
+    }
+
+    .header-img-adapt {
+        display: block;
+    }
+
+    .header-down {
+        margin-bottom: 20px;
+    }
+
+    .mobile-nav {
+        display: block;
+    }
+
+    .nav-menu {
+        gap: 0;
+        justify-content: space-between;
+    }
+
+    .slide {
+        padding: 15px 16px;
+    }
+
+    .s1 {
+        background-image: url("../images/banner1-mobile.png");
+    }
+
+    .s2 {
+        background-image: url("../images/banner2-mobile.png");
+    }
+
+    .slide__title {
+        font-size: 14px;
+        line-height: normal;
+        margin-bottom: 3px;
+    }
+
+    .slider__text {
+        font-size: 7px;
+        line-height: normal;
+        margin-bottom: 14px;
+    }
+
+    .slider__button {
+        padding: 6px 12px;
+        font-size: 8px;
+    }
+
+    .arrows {
+        right: 12px;
+        bottom: 8px;
+    }
+
+    .arrows img {
+        padding: 5px 6px;
+    }
+
+    .slider-section {
+        margin-bottom: 43px;
+    }
+
+    .promotions {
+        gap: 35px;
+        overflow: hidden;
+    }
+
+    .banner .container {
+        background-image: url("../images/banner-online-zakazi-mobile.png");
+    }
+
+    .banner__text {
+        font-size: 12px;
+    }
+
+    .section__title {
+        font-size: 18px;
+    }
+
+    .popular-section .section__title {
+        max-width: 115px;
+    }
+
+    .popular-section .section__link {
+        color: #871713;
+        font-size: 14px;
+    }
+
+    .popular-categories {
+        flex-wrap: wrap;
+        gap: 19px;
+    }
+
+    .c1 {
+        background-position: center 0px !important;
+    }
+
+    .category {
+        width: 163px;
+        height: 163px;
+        background-position: center 30px;
+    }
+
+    .category__title {
+        text-align: center;
+    }
+
+    .footer, .mail-section {
+        display: none;
+    }
+
+    .mobile-footer {
+        display: block;
+    }
+
+    .social {
+        gap: 10px;
+        margin-bottom: 44px;
+    }
+
+    .down-menu {
+        display: block;
+    }
+
+    .master-classes-info {
+        flex-direction: column;
+    }
+
+    .master-classes-section__title {
+        font-size: 18px;
+    }
+
+    .master-classes-section .slide {
+        background-image: url("../images/banner-master-klassi-mobile.png");
+        padding: 19px 18px;
+    }
+
+    .master-classes__title {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+
+    .adapt {
+        display: none;
+    }
+
+    .delivery-section__input {
+        width: 345px;
+    }
+
+    .delivery-section__title {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .map {
+        width: 345px;
+        height: 300px;
+        margin-bottom: 33px;
+    }
+
+    .mobile-form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .login__title {
+        font-size: 18px;
+        font-weight: 700;
+    }
+}

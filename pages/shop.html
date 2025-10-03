@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/media.css">
+    <script src="../js/script.js" defer></script>
+    <title>Da Vinci - Наши магазины</title>
+</head>
+
+<body>
+    <!-- Модальное окно -->
+    <div class="login-wrapper">
+        <div class="login">
+            <div class="cross-wrapper">
+                <img src="../images/krestik.png" alt="" id="modalClose">
+            </div>
+            <form action="#">
+                <h2 class="login__title">Вход в личный кабинет</h2>
+                <input type="tel" class="login__input" placeholder="Введите телефон">
+                <button type="submit" class="login__submit">Войти</button>
+                <p class="alternative__text">или</p>
+                <a href="#" class="login__button">Войти по почте</a>
+            </form>
+        </div>
+    </div>
+
+    <!-- Шапка -->
+    <header class="header">
+        <img src="../images/header-adapt.png" alt="" class="header-img-adapt">
+        <div class="container">
+            <div class="header-up">
+                <p class="location"><img src="../images/main-img/mapPoint.png" alt=""> Альметьевск</p>
+                <nav class="nav">
+                    <ul class="nav-menu">
+                        <li><a href="shop.html" class="nav-menu__link">Магазины</a></li>
+                        <li><a href="master-classes.html" class="nav-menu__link">Мастер-классы </a></li>
+                        <li><a href="delivery.html" class="nav-menu__link">Доставка</a></li>
+                    </ul>
+                </nav>
+                <p class="phone-number">8 800 555-35-35</p>
+            </div>
+            <div class="header-down">
+                <a href="../index.html"><img src="../images/main-img/logo.png" alt=""></a>
+                <input type="text" class="header__input" placeholder="Поиск товаров">
+                <div class="header-buttons">
+                    <div class="header-button" id="profileButton">
+                        <img src="../images/main-img/profil.png" alt="">
+                        <p class="header-button__text">Профиль</p>
+                    </div>
+                    <div class="header-button">
+                        <img src="../images/main-img/basket.png" alt="">
+                        <p class="header-button__text">Корзина</p>
+                    </div>
+                </div>
+            </div>
+            <nav class="mobile-nav">
+                <ul class="nav-menu">
+                    <li><a href="shop.html" class="nav-menu__link">Магазины</a></li>
+                    <li><a href="master-classes.html" class="nav-menu__link">Мастер-классы </a></li>
+                    <li><a href="delivery.html" class="nav-menu__link">Доставка</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="main">
+        <section class="shops-section">
+            <div class="container">
+                <h2 class="shops-section__title">Магазины</h2>
+                <div class="shops">
+                    <div class="shop active">
+                        <img src="../images/magazini-img/location.png" alt="">
+                        <p class="shop__city">Альметьевск</p>
+                    </div>
+                    <div class="shop">
+                        <img src="../images/magazini-img/location.png" alt="">
+                        <p class="shop__city">Казань</p>
+                    </div>
+                    <div class="shop">
+                        <img src="../images/magazini-img/location.png" alt="">
+                        <p class="shop__city">Бугульма</p>
+                    </div>
+                </div>
+                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A359a1a65d08e02c3a7ecae39a5febd2a73361eef50dcb18449037e21d88d83ba&amp;source=constructor" frameborder="0" class="map"></iframe>
+            </div>
+        </section>
+        
+
+        <section class="mail-section">
+            <div class="container">
+                <div class="mail-section-info">
+                    <img src="../images/main-img/footer-banner-image.png" alt="">
+                    <div class="mail-section-text">
+                        <h3 class="main-section__title">Будьте в курсе!</h3>
+                        <p class="mail-section__text">Узнавайте первыми про акции, новые <br>
+                            мастер-классы или новинки</p>
+                    </div>
+                </div>
+                <a href="#" class="mail-section__button">Подписаться</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-column">
+                <p class="footer__title">Компания</p>
+                <a href="#" class="footer__text">Наши магазины</a>
+            </div>
+            <div class="footer-column">
+                <p class="footer__title">Творчество</p>
+                <a href="#" class="footer__text">Уроки творчества</a>
+            </div>
+            <div class="footer-column">
+                <p class="footer__title">Сервис и помощь</p>
+                <a href="#" class="footer__text">Доставка</a>
+            </div>
+            <div class="footer-column">
+                <p class="footer__title">Выгодно</p>
+                <a href="#" class="footer__text">Акции</a>
+            </div>
+            <div class="footer-column">
+                <p class="footer__title">Обратная связь</p>
+                <a href="#" class="footer__text">8 800 555-35-35 <br> Бесплатно по России</a>
+            </div>
+        </div>
+        <div class="container">
+            <p class="footer__address">Продавец: АО «Da Vinci» ОГРН: 1077761771537 Юридический адрес: 123456, г. Альметьевск, ул. Примерная, д. 123</p>
+            <div class="social">
+                <img src="../images/main-img/vk.png" alt="">
+                <img src="../images/main-img/youtube.png" alt="">
+                <img src="../images/main-img/tt.png" alt="">
+                <img src="../images/main-img/tg.png" alt="">
+            </div>
+        </div>
+    </footer>
+
+    <footer class="mobile-footer">
+        <div class="container">
+            <div class="mobile-footer-accordeons">
+                <details class="accordeon">
+                    <summary class="accordeon__title">Компания</summary>
+                    <div class="accordeon-content">
+                        <a href="#" class="footer__text">Наши магазины</a>
+                    </div>
+                </details>
+                <details class="accordeon">
+                    <summary class="accordeon__title">Творчество</summary>
+                    <div class="accordeon-content">
+                        <a href="#" class="footer__text">Уроки творчества</a>
+                    </div>
+                </details>
+                <details class="accordeon">
+                    <summary class="accordeon__title">Сервис и помощь</summary>
+                    <div class="accordeon-content">
+                        <a href="#" class="footer__text">Доставка</a>
+                    </div>
+                </details>
+                <details class="accordeon">
+                    <summary class="accordeon__title">Выгодно</summary>
+                    <div class="accordeon-content">
+                        <a href="#" class="footer__text">Акции</a>
+                    </div>
+                </details>
+                <details class="accordeon">
+                    <summary class="accordeon__title">Обратная связь</summary>
+                    <div class="accordeon-content">
+                        <a href="#" class="footer__text">8 800 555-35-35 <br> Бесплатно по России</a>
+                    </div>
+                </details>
+            </div>
+            <div class="social">
+                <img src="../images/main-img/vk.png" alt="">
+                <img src="../images/main-img/youtube.png" alt="">
+                <img src="../images/main-img/tt.png" alt="">
+                <img src="../images/main-img/tg.png" alt="">
+            </div>
+            <div class="mobile-mail-section">
+                <p class="mobile-mail__title">Будьте в курсе!</p>
+                <p class="mobile-mail__text">Узнавайте первыми про акции, новые мастер-
+                    классы или новинки</p>
+                <a href="#" class="mobile-mail__button">Подписаться</a>
+            </div>
+            <div class="mobile-footer-end">
+                <a href="index.html"><img src="../images/main-img/logo-mobile.png" alt=""></a>
+                <p class="mobile__address">Продавец: АО «Da Vinci» ОГРН: 1077761771537 Юридический адрес: 123456, г. Альметьевск, ул. Примерная, д. 123</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="down-menu">
+        <div class="container">
+            <div class="down-menu__item">
+                <img src="../images/main-img/home.png" alt="">
+                <p class="down-menu__text down-menu__text-active">Главная</p>
+            </div>
+            <div class="down-menu__item">
+                <img src="../images/main-img/cart.png" alt="">
+                <p class="down-menu__text">Корзина</p>
+            </div>
+            <div class="down-menu__item"  id="mobileProfileButton">
+                <img src="../images/main-img/profil.png" alt="">
+                <p class="down-menu__text">Профиль</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
